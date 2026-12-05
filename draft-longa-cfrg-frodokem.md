@@ -3,19 +3,16 @@ title: "FrodoKEM: key encapsulation from learning with errors"
 abbrev: "FrodoKEM"
 category: info
 
-docname: draft-longa-cfrg-frodokem-03
-submissiontype: IRTF
-date: 2026-06-22
+docname: draft-longa-cfrg-frodokem-04
+submissiontype: independent
+date: 2026-12-05
 v: 3
 ipr: trust200902
-workgroup: CFRG
 pi: [toc, sortrefs, symrefs]
 keyword:
  - FrodoKEM
  - PQC
-venue:
-  group: Working Group
-  repo: github.com/dstebila/frodokem-internet-draft
+repo: github.com/dstebila/frodokem-internet-draft
 
 author:
  -
@@ -34,7 +31,6 @@ author:
     fullname: Douglas Stebila
     organization: University of Waterloo
     email: dstebila@uwaterloo.ca
-
 
 normative:
   FIPS197:
